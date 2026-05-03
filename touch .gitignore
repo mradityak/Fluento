@@ -1,0 +1,8 @@
+node_modules/
+ios/Pods/
+ios/build/
+android/build/
+android/app/build/
+.env
+*.log
+.DS_Store
